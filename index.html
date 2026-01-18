@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Windows Server 填空题自测</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "微软雅黑", sans-serif;
+        }
+        body {
+            background-color: #f5f7fa;
+            padding: 20px;
+            line-height: 1.6;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: #fff;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.08);
+        }
+        h1 {
+            text-align: center;
+            color: #2c3e50;
+            margin-bottom: 30px;
+            font-size: 22px;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 10px;
+        }
+        .question-item {
+            margin-bottom: 18px;
+            padding: 10px;
+            border-radius: 4px;
+            transition: all 0.2s;
+        }
+        .question-item:hover {
+            background-color: #f9fcff;
+        }
+        .question-title {
+            font-size: 16px;
+            color: #333;
+            margin-bottom: 8px;
+        }
+        .answer-input {
+            width: 100%;
+            padding: 8px 12px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            font-size: 15px;
+            outline: none;
+        }
+        .answer-input:focus {
+            border-color: #3498db;
+            box-shadow: 0 0 0 2px rgba(52,152,219,0.2);
+        }
+        .btn-group {
+            margin-top: 8px;
+            display: flex;
+            gap: 10px;
+        }
+        .btn {
+            padding: 6px 12px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 14px;
+        }
+        .show-ans-btn {
+            background-color: #3498db;
+            color: #fff;
+        }
+        .show-ans-btn:hover {
+            background-color: #2980b9;
+        }
+        .correct-ans {
+            margin-top: 8px;
+            padding: 8px;
+            border-radius: 4px;
+            font-weight: bold;
+            display: none;
+        }
+        .correct {
+            background-color: #d4edda;
+            color: #155724;
+            border: 1px solid #c3e6cb;
+        }
+        .wrong {
+            background-color: #f8d7da;
+            color: #721c24;
+            border: 1px solid #f5c6cb;
+        }
+        .global-btn {
+            margin-top: 30px;
+            text-align: center;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+        .check-all {
+            background-color: #27ae60;
+            color: #fff;
+            padding: 10px 20px;
+            font-size: 16px;
+        }
+        .check-all:hover {
+            background-color: #219653;
+        }
+        .reset {
+            background-color: #f39c12;
+            color: #fff;
+            padding: 10px 20px;
+            font-size: 16px;
+        }
+        .reset:hover {
+            background-color: #e67e22;
+        }
+        .score {
+            text-align: center;
+            margin-top: 20px;
+            font-size: 18px;
+            font-weight: bold;
+            color: #2c3e50;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Windows Server 组策略/服务器配置 填空题（自测版）</h1>
+        <div class="question-list">
+            <!-- 所有填空题 -->
+            <div class="question-item" data-ans="组策略对象">
+                <div class="question-title">1. GPO的中文名字是 <span style="text-decoration: underline; padding:0 5px;"></span>。</div>
+                <input type="text" class="answer-input" placeholder="请输入答案">
+                <div class="btn-group">
+                    <button class="btn show-ans-btn">查看答案</button>
+                </div>
+                <div class="correct-ans"></div>
+            </div>
+            <div class="question-item" data-ans="SYSVOL文件夹和活动目录数据库|GPC与GPT存储位置">
+                <div class="question-title">2. GPO的组件被存放在 <span style="text-decoration: underline; padding:0 5px;"></span>。</div>
+                <input type="text" class="answer-input" placeholder="请输入答案">
+                <div class="btn-group">
+                    <button class="btn show-ans-btn">查看答案</button>
+                </div>
+                <div class="correct-ans"></div>
+            </div>
+            <div class="question-item" data-ans="不能">
+                <div class="question-title">3. 管理员 <span style="text-decoration: underline; padding:0 5px;"></span> 将GPO和默认的活动目录容器——计算机，用户和Builtin相连。（填能或不能）</div>
+                <input type="text" class="answer-input" placeholder="请输入答案">
+                <div class="btn-group">
+                    <button class="btn show-ans-btn">查看答案</button>
+                </div>
+                <div class="correct-ans"></div>
+            </div>
+            <div class="question-item" data-ans="链接">
+                <div class="question-title">4. 当已存在一个GPO没有设置时可以创建一个新的GPO，否则把已存在的GPO <span style="text-decoration: underline; padding:0 5px;"></span> 到需要设定组策略的站点、域以及组织单位。</div>
+                <input type="text" class="answer-input" placeholder="请输入答案">
+                <div class="btn-group">
+                    <button class="btn show-ans-btn">查看答案</button>
+                </div>
+                <div class="correct-ans"></div>
+            </div>
+            <div class="question-item" data-ans="链接的">
+                <div class="question-title">5. 在创建组策略对象时可以创建 <span style="text-decoration: underline; padding:0 5px;"></span> 的组策略和未连接的组策略对象。</div>
+                <input type="text" class="answer-input" placeholder="请输入答案">
+                <div class="btn-group">
+                    <button class="btn show-ans-btn">查看答案</button>
+                </div>
+                <div class="correct-ans"></div>
+            </div>
+            <div class="question-item" data-ans="mmc">
+                <div class="question-title">6. 打开控制台的命令是 <span style="text-decoration: underline; padding:0 5px;"></span>。</div>
+                <input type="text" class="answer-input" placeholder="请输入答案">
+                <div class="btn-group">
+                    <button class="btn show-ans-btn">查看答案</button>
+                </div>
+                <div class="correct-ans"></div>
+            </div>
+            <div class="question-item" data-ans="子容器">
+                <div class="question-title">7. 来自父容器的GPO设置和来子容器的GPO设置冲突时， <span style="text-decoration: underline; padding:0 5px;"></span> 的设置发挥作用。</div>
+                <input type="text" class="answer-input" placeholder="请输入答案">
+                <div class="btn-group">
+                    <button class="btn show-ans-btn">查看答案</button>
+                </div>
+                <div class="correct-ans"></div>
+            </div>
+            <div class="question-item" data-ans="阻止继承">
+                <div class="question-title">8. 当活动目录容器需要唯一的组策略设置，并需要确保设置不被继承时，可以启用 <span style="text-decoration: underline; padding:0 5px;"></span>。</div>
+                <input type="text" class="answer-input" placeholder="请输入答案">
+                <div class="btn-group">
+                    <button class="btn show-ans-btn">查看答案</button>
+                </div>
+                <div class="correct-ans"></div>
+            </div>
+            <div class="question-item" data-ans="禁止替代|No Override">
+                <div class="question-title">9. 当一个组策略不允许它以下级的组策略阻止它时可设置 <span style="text-decoration: underline; padding:0 5px;"></span>。</div>
+                <input type="text" class="answer-input" placeholder="请输入答案">
+                <div class="btn-group">
+                    <button class="btn show-ans-btn">查看答案</button>
+                </div>
+                <div class="correct-ans"></div>
+            </div>
+            <div class="question-item" data-ans="gpupdate /force">
+                <div class="question-title">10. 在客户端强制刷新组策略的命令是 <span style="text-decoration: underline; padding:0 5px;"></span>。</div>
+                <input type="text" class="answer-input" placeholder="请输入答案">
+                <div class="btn-group">
+                    <button class="btn show-ans-btn">查看答案</button>
+                </div>
+                <div class="correct-ans"></div>
+            </div>
+            <div class="question-item" data-ans="administrator">
+                <div class="question-title">11. 管理员的用户名为 <span style="text-decoration: underline; padding:0 5px;"></span>。</div>
+                <input type="text" class="answer-input" placeholder="请输入答案">
+                <div class="btn-group">
+                    <button class="btn show-ans-btn">查看答案</button>
+                </div>
+                <div class="correct-ans"></div>
+            </div>
+            <div class="question-item" data-ans="二级|三级|主机">
+                <div class="question-title">12. 某学校域名为www.szpt.edu.cn，szpt是edu下属的一个 <span style="text-decoration: underline; padding:0 5px;"></span> 域名，www.szpt.edu.cn是一个 <span style="text-decoration: underline; padding:0 5px;"></span> 域名。</div>
+                <input type="text" class="answer-input" placeholder="请输入答案，多个答案用顿号分隔">
+                <div class="btn-group">
+                    <button class="btn show-ans-btn">查看答案</button>
+                </div>
+                <div class="correct-ans"></div>
+            </div>
+            <div class="question-item" data-ans="主|扩展">
+                <div class="question-title">13. 基本磁盘一般包含 <span style="text-decoration: underline; padding:0 5px;"></span> 分区和 <span style="text-decoration: underline; padding:0 5px;"></span> 分区。</div>
+                <input type="text" class="answer-input" placeholder="请输入答案，多个答案用顿号分隔">
+                <div class="btn-group">
+                    <button class="btn show-ans-btn">查看答案</button>
+                </div>
+                <div class="correct-ans"></div>
+            </div>
+            <div class="question-item" data-ans="活动目录|Active Directory">
+                <div class="question-title">14. 独立服务器上安装了 <span style="text-decoration: underline; padding:0 5px;"></span> 就升级为域控制器。</div>
+                <input type="text" class="answer-input" placeholder="请输入答案">
+                <div class="btn-group">
+                    <button class="btn show-ans-btn">查看答案</button>
+                </div>
+                <div class="correct-ans"></div>
+            </div>
+            <div class="question-item" data-ans="服务器管理器">
+                <div class="question-title">15. Windows Server 2008中的 <span style="text-decoration: underline; padding:0 5px;"></span>，相当于Windows Server 2003中的Windows组件。</div>
+                <input type="text" class="answer-input" placeholder="请输入答案">
+                <div class="btn-group">
+                    <button class="btn show-ans-btn">查看答案</button>
+                </div>
+                <div class="correct-ans"></div>
+            </div>
+            <div class="question-item" data-ans="动态主机配置协议|Dynamic Host Configuration Protocol|DHCP">
+                <div class="question-title">16. DHCP全称： <span style="text-decoration: underline; padding:0 5px;"></span>。</div>
+                <input type="text" class="answer-input" placeholder="请输入答案">
+                <div class="btn-group">
+                    <button class="btn show-ans-btn">查看答案</button>
+                </div>
+                <div class="correct-ans"></div>
+            </div>
+            <div class="question-item" data-ans="C/S|B/S|万维网应用|Web应用">
+                <div class="question-title">17. Web服务、大型数据库服务等都是典型的 <span style="text-decoration: underline; padding:0 5px;"></span> 模式， <span style="text-decoration: underline; padding:0 5px;"></span> 是B/S模式。</div>
+                <input type="text" class="answer-input" placeholder="请输入答案，多个答案用顿号分隔">
+                <div class="btn-group">
+                    <button class="btn show-ans-btn">查看答案</button>
+                </div>
+                <div class="correct-ans"></div>
+            </div>
+            <div class="question-item" data-ans="域控制器">
+                <div class="question-title">19. 独立服务器上安装活动目录就升级为 <span style="text-decoration: underline; padding:0 5px;"></span>。</div>
+                <input type="text" class="answer-input" placeholder="请输入答案">
+                <div class="btn-group">
+                    <button class="btn show-ans-btn">查看答案</button>
+                </div>
+                <div class="correct-ans"></div>
+            </div>
+            <div class="question-item" data-ans="\\10.10.10.1\test">
+                <div class="question-title">20. 一台共享服务器的IP地址为10.10.10.1，共享文件名称是test，此共享文件的UNC路径为 <span style="text-decoration: underline; padding:0 5px;"></span>。</div>
+                <input type="text" class="answer-input" placeholder="请输入答案">
+                <div class="btn-group">
+                    <button class="btn show-ans-btn">查看答案</button>
+                </div>
+                <div class="correct-ans"></div>
+            </div>
+            <div class="question-item" data-ans="活动目录|目录服务">
+                <div class="question-title">21. Active Directory又称 <span style="text-decoration: underline; padding:0 5px;"></span>，是Windows Server系统中非常重要的 <span style="text-decoration: underline; padding:0 5px;"></span>。</div>
+                <input type="text" class="answer-input" placeholder="请输入答案，多个答案用顿号分隔">
+                <div class="btn-group">
+                    <button class="btn show-ans-btn">查看答案</button>
+                </div>
+                <div class="correct-ans"></div>
+            </div>
+            <div class="question-item" data-ans="nslookup|dig">
+                <div class="question-title">22. 可以用来检测DNS资源创建的是否正确的两个工具是 <span style="text-decoration: underline; padding:0 5px;"></span> 命令和 <span style="text-decoration: underline; padding:0 5px;"></span> 命令。</div>
+                <input type="text" class="answer-input" placeholder="请输入答案，多个答案用顿号分隔">
+                <div class="btn-group">
+                    <button class="btn show-ans-btn">查看答案</button>
+                </div>
+                <div class="correct-ans"></div>
+            </div>
+            <div class="question-item" data-ans="ipconfig|ipconfig /release|ipconfig /renew">
+                <div class="question-title">23. 在Windows Server 2008环境下，使用 <span style="text-decoration: underline; padding:0 5px;"></span> 命令可以查看IP地址配置，释放IP地址使用 <span style="text-decoration: underline; padding:0 5px;"></span> 命令，续订IP地址使用 <span style="text-decoration: underline; padding:0 5px;"></span> 命令。</div>
+                <input type="text" class="answer-input" placeholder="请输入答案，多个答案用顿号分隔">
+                <div class="btn-group">
+                    <button class="btn show-ans-btn">查看答案</button>
+                </div>
+                <div class="correct-ans"></div>
+            </div>
+            <div class="question-item" data-ans="4|3个主分区和1个扩展分区|4个主分区">
+                <div class="question-title">26. 一个基本磁盘最多可以分为 <span style="text-decoration: underline; padding:0 5px;"></span> 个区，即 <span style="text-decoration: underline; padding:0 5px;"></span>。</div>
+                <input type="text" class="answer-input" placeholder="请输入答案，多个答案用顿号分隔">
+                <div class="btn-group">
+                    <button class="btn show-ans-btn">查看答案</button>
+                </div>
+                <div class="correct-ans"></div>
+            </div>
+            <div class="question-item" data-ans="域控制器|成员服务器|独立服务器">
+                <div class="question-title">27. Windows Server 2008服务器的三种角色是 <span style="text-decoration: underline; padding:0 5px;"></span>， <span style="text-decoration: underline; padding:0 5px;"></span>， <span style="text-decoration: underline; padding:0 5px;"></span>。</div>
+                <input type="text" class="answer-input" placeholder="请输入答案，多个答案用顿号分隔">
+                <div class="btn-group">
+                    <button class="btn show-ans-btn">查看答案</button>
+                </div>
+                <div class="correct-ans"></div>
+            </div>
+            <div class="question-item" data-ans="administrator|guest">
+                <div class="question-title">28. Windows Server 2008默认只有 <span style="text-decoration: underline; padding:0 5px;"></span> 账户和 <span style="text-decoration: underline; padding:0 5px;"></span> 账户。</div>
+                <input type="text" class="answer-input" placeholder="请输入答案，多个答案用顿号分隔">
+                <div class="btn-group">
+                    <button class="btn show-ans-btn">查看答案</button>
+                </div>
+                <div class="correct-ans"></div>
+            </div>
+            <div class="question-item" data-ans="基本磁盘|动态磁盘">
+                <div class="question-title">29. 磁盘存储类型分为 <span style="text-decoration: underline; padding:0 5px;"></span> 和 <span style="text-decoration: underline; padding:0 5px;"></span> 两种。</div>
+                <input type="text" class="answer-input" placeholder="请输入答案，多个答案用顿号分隔">
+                <div class="btn-group">
+                    <button class="btn show-ans-btn">查看答案</button>
+                </div>
+                <div class="correct-ans"></div>
+            </div>
+            <div class="question-item" data-ans="简单卷|跨区卷|带区卷|镜像卷|RAID-5卷">
+                <div class="question-title">30. 动态磁盘可以创建的卷有： <span style="text-decoration: underline; padding:0 5px;"></span>， <span style="text-decoration: underline; padding:0 5px;"></span>， <span style="text-decoration: underline; padding:0 5px;"></span>， <span style="text-decoration: underline; padding:0 5px;"></span>， <span style="text-decoration: underline; padding:0 5px;"></span>。</div>
+                <input type="text" class="answer-input" placeholder="请输入答案，多个答案用顿号分隔">
+                <div class="btn-group">
+                    <button class="btn show-ans-btn">查看答案</button>
+                </div>
+                <div class="correct-ans"></div>
+            </div>
+            <div class="question-item" data-ans="主要区域|主区域|辅助区域">
+                <div class="question-title">33. DNS区域分为两大类 <span style="text-decoration: underline; padding:0 5px;"></span> 和 <span style="text-decoration: underline; padding:0 5px;"></span>。</div>
+                <input type="text" class="answer-input" placeholder="请输入答案，多个答案用顿号分隔">
+                <div class="btn-group">
+                    <button class="btn show-ans-btn">查看答案</button>
+                </div>
+                <div class="correct-ans"></div>
+            </div>
+            <div class="question-item" data-ans="递归查询|迭代查询">
+                <div class="question-title">34. DNS的查询方式分为 <span style="text-decoration: underline; padding:0 5px;"></span> 和 <span style="text-decoration: underline; padding:0 5px;"></span> 两种。</div>
+                <input type="text" class="answer-input" placeholder="请输入答案，多个答案用顿号分隔">
+                <div class="btn-group">
+                    <button class="btn show-ans-btn">查看答案</button>
+                </div>
+                <div class="correct-ans"></div>
+            </div>
+            <div class="question-item" data-ans="HTTP|超文本传输协议">
+                <div class="question-title">35. <span style="text-decoration: underline; padding:0 5px;"></span> 是WEB客户机与WEB服务器之间的应用层传输协议。</div>
+                <input type="text" class="answer-input" placeholder="请输入答案">
+                <div class="btn-group">
+                    <button class="btn show-ans-btn">查看答案</button>
+                </div>
+                <div class="correct-ans"></div>
+            </div>
+            <div class="question-item" data-ans="域名系统|Domain Name System|DNS">
+                <div class="question-title">36. DNS的中文名称是 <span style="text-decoration: underline; padding:0 5px;"></span>。</div>
+                <input type="text" class="answer-input" placeholder="请输入答案">
+                <div class="btn-group">
+                    <button class="btn show-ans-btn">查看答案</button>
+                </div>
+                <div class="correct-ans"></div>
+            </div>
+        </div>
+
+        <div class="global-btn">
+            <button class="btn check-all">全部核对答案+统计得分</button>
+            <button class="btn reset">重置所有题目</button>
+        </div>
+        <div class="score"></div>
+    </div>
+
+    <script>
+        // 获取所有元素
+        const questionItems = document.querySelectorAll('.question-item');
+        const showAnsBtns = document.querySelectorAll('.show-ans-btn');
+        const checkAllBtn = document.querySelector('.check-all');
+        const resetBtn = document.querySelector('.reset');
+        const scoreBox = document.querySelector('.score');
+
+        // 核心：近似匹配答案的方法
+        function isAnswerCorrect(userAns, correctAns) {
+            if (!userAns.trim()) return false;
+            // 转小写+去空格，忽略大小写和空格差异
+            const uAns = userAns.toLowerCase().replace(/\s+/g, '');
+            const cAnsList = correctAns.split('|').map(item => item.toLowerCase().replace(/\s+/g, ''));
+            // 只要用户答案包含任意一个正确答案关键词，就判定正确
+            return cAnsList.some(cAns => uAns.includes(cAns) || cAns.includes(uAns));
+        }
+
+        // 单个题目查看答案
+        showAnsBtns.forEach((btn, index) => {
+            btn.addEventListener('click', () => {
+                const item = questionItems[index];
+                const input = item.querySelector('.answer-input');
+                const ansBox = item.querySelector('.correct-ans');
+                const correctAns = item.dataset.ans;
+                const userAns = input.value;
+
+                const isCorrect = isAnswerCorrect(userAns, correctAns);
+                ansBox.style.display = 'block';
+                if (isCorrect) {
+                    ansBox.className = 'correct-ans correct';
+                    ansBox.innerHTML = `✅ 正确！标准答案：${correctAns.replace(/\|/g, ' / ')}`;
+                } else {
+                    ansBox.className = 'correct-ans wrong';
+                    ansBox.innerHTML = `❌ 错误！你的答案：${userAns || '未填写'} | 标准答案：${correctAns.replace(/\|/g, ' / ')}`;
+                }
+            });
+        });
+
+        // 全部核对+统计得分
+        checkAllBtn.addEventListener('click', () => {
+            let correctNum = 0;
+            const totalNum = questionItems.length;
+
+            questionItems.forEach(item => {
+                const input = item.querySelector('.answer-input');
+                const ansBox = item.querySelector('.correct-ans');
+                const correctAns = item.dataset.ans;
+                const userAns = input.value;
+
+                const isCorrect = isAnswerCorrect(userAns, correctAns);
+                ansBox.style.display = 'block';
+                if (isCorrect) {
+                    ansBox.className = 'correct-ans correct';
+                    ansBox.innerHTML = `✅ 正确！标准答案：${correctAns.replace(/\|/g, ' / ')}`;
+                    correctNum++;
+                } else {
+                    ansBox.className = 'correct-ans wrong';
+                    ansBox.innerHTML = `❌ 错误！你的答案：${userAns || '未填写'} | 标准答案：${correctAns.replace(/\|/g, ' / ')}`;
+                }
+            });
+
+            // 计算得分和正确率
+            const score = Math.round((correctNum / totalNum) * 100);
+            scoreBox.innerHTML = `得分：${correctNum}/${totalNum} 道正确 | 正确率：${score}%`;
+        });
+
+        // 重置所有题目
+        resetBtn.addEventListener('click', () => {
+            questionItems.forEach(item => {
+                const input = item.querySelector('.answer-input');
+                const ansBox = item.querySelector('.correct-ans');
+                input.value = '';
+                ansBox.style.display = 'none';
+                ansBox.innerHTML = '';
+            });
+            scoreBox.innerHTML = '';
+        });
+    </script>
+</body>
+</html>
